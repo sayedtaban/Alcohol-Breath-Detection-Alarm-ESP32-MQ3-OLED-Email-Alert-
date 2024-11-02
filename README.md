@@ -114,3 +114,4 @@ Also set sender/recipient in `include/config.h`:
 - Gmail SMTP host/port: `smtp.gmail.com:465` (SSL)
 - Ensure your network allows outbound SMTP
 - If email fails, the system waits for cooldown then returns to standby
+
